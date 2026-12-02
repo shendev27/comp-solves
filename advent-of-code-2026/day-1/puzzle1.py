@@ -18,3 +18,8 @@ for i in range(len(input_numbers)):
 all_numbers = sorted(all_numbers, reverse=True)
 
 print(all_numbers[0][1]*all_numbers[1][1]*all_numbers[2][1])
+#this is for part I of day I
+
+all_numbers = sorted(all_numbers)
+print(all_numbers[1][1]*all_numbers[2][1]*all_numbers[3][1])
+#this is for part II of day I
